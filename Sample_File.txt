@@ -1,0 +1,2 @@
+This file is now opened in writing mode.
+This line is added using append mode.

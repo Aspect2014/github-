@@ -1,0 +1,13 @@
+file_read=open("Sample_File.txt","r")
+print("file in reading mode")
+print(file_read.read())
+file_read.close()
+file_write = open("Sample_File.txt", "w")
+print("file in writing mode")
+file_write.write("This file is now opened in writing mode.")
+file_write.close()
+file_append = open("Sample_File.txt", "a")
+print("file in append mode")
+file_append.write("\nThis line is added using append mode.")
+file_append.close()
+
